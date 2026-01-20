@@ -1,0 +1,218 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "2:5424256190069097654",
+      "lastPropertyId": "14:3711417634684635927",
+      "name": "Cebuano",
+      "properties": [
+        {
+          "id": "1:3297450257374069374",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:4120798083915528509",
+          "name": "favorite",
+          "type": 1
+        },
+        {
+          "id": "3:6488594242155284068",
+          "name": "word",
+          "type": 9
+        },
+        {
+          "id": "4:3375937493000418483",
+          "name": "phonetics",
+          "type": 9
+        },
+        {
+          "id": "5:4359604413601944608",
+          "name": "definition",
+          "type": 9
+        },
+        {
+          "id": "6:4410804460618603306",
+          "name": "wordclass",
+          "type": 9
+        },
+        {
+          "id": "9:5993604957080745589",
+          "name": "translation",
+          "type": 27
+        },
+        {
+          "id": "11:2534438158294758405",
+          "name": "falsiID",
+          "type": 6
+        },
+        {
+          "id": "12:6930900065451000211",
+          "name": "vLocation",
+          "type": 9
+        },
+        {
+          "id": "13:944804058369936506",
+          "name": "synonyms",
+          "type": 27
+        },
+        {
+          "id": "14:3711417634684635927",
+          "name": "antonyms",
+          "type": 27
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:5804476827186403340",
+      "lastPropertyId": "14:5164181513255976945",
+      "name": "Sinama",
+      "properties": [
+        {
+          "id": "1:639806801317579269",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:6408033221644917225",
+          "name": "word",
+          "type": 9
+        },
+        {
+          "id": "3:5601337307911375291",
+          "name": "phonetics",
+          "type": 9
+        },
+        {
+          "id": "4:3012544398819763523",
+          "name": "definition",
+          "type": 9
+        },
+        {
+          "id": "5:7392037227394917865",
+          "name": "wordclass",
+          "type": 9
+        },
+        {
+          "id": "8:5614663211079428766",
+          "name": "favorite",
+          "type": 1
+        },
+        {
+          "id": "9:8377909366640064191",
+          "name": "translation",
+          "type": 27
+        },
+        {
+          "id": "11:3412916660620975148",
+          "name": "falsiID",
+          "type": 6
+        },
+        {
+          "id": "12:7449313520655300406",
+          "name": "vLocation",
+          "type": 9
+        },
+        {
+          "id": "13:313582529859671510",
+          "name": "synonyms",
+          "type": 27
+        },
+        {
+          "id": "14:5164181513255976945",
+          "name": "antonyms",
+          "type": 27
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "4:8548466103803415446",
+      "lastPropertyId": "4:144045961533104343",
+      "name": "History",
+      "properties": [
+        {
+          "id": "1:7269149349396057337",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3238069311372049737",
+          "name": "cebuWords",
+          "type": 27
+        },
+        {
+          "id": "3:6799239425992048218",
+          "name": "samaWords",
+          "type": 27
+        },
+        {
+          "id": "4:144045961533104343",
+          "name": "falsiID",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "5:1516755338067879861",
+      "lastPropertyId": "4:5970150735040196198",
+      "name": "Settings",
+      "properties": [
+        {
+          "id": "1:7535461794843389902",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "3:2927740331039074759",
+          "name": "entryInit",
+          "type": 1
+        },
+        {
+          "id": "4:5970150735040196198",
+          "name": "falsiID",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "5:1516755338067879861",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [
+    1195849223175310472
+  ],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [
+    7529546022024678283,
+    6788866357065229717,
+    5675152063512101335,
+    7095765733977096248,
+    7247279922972229348,
+    5096005393290620398,
+    7681555954585842221,
+    1410184899489709649,
+    8158258736346919400,
+    657343990251398756,
+    5182652327606154046,
+    84708085184473576,
+    3715723071935400135,
+    512348985802048606,
+    8483032271389224351,
+    3930529805545316833
+  ],
+  "retiredRelationUids": [],
+  "version": 1
+}
