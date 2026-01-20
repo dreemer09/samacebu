@@ -8,13 +8,16 @@ SamaCebu is an application used to translate some words and phrases of Cebuano t
 
 ## Showcase
 
-<video src="https://github.com/user-attachments/assets/2a5e6539-caec-4b8c-acdb-60bb1cbf1bb2" 
-       autoplay 
-       loop 
-       muted 
-       playsinline
-       style="max-width: 100%; border-radius: 10px;">
-</video>
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/2a5e6539-caec-4b8c-acdb-60bb1cbf1bb2" 
+    width="600" 
+    autoplay 
+    loop 
+    muted 
+    playsinline
+    style="max-width: 100%; border-radius: 10px;">
+  </video>
+</div>
 
 ## Build and Installation
 
@@ -33,7 +36,7 @@ Before you begin, ensure you have the following installed on your machine:
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/your-username/your-repo-name.git]
+    git clone https://github.com/dreemer09/samacebu.git
     cd your-repo-name
     ```
 
@@ -57,4 +60,5 @@ Before you begin, ensure you have the following installed on your machine:
     The output file can be found at: 
     ```bash
     build/app/outputs/flutter-apk/app-release.apk.
+
     ```
